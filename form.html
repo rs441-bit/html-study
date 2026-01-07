@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form DEMO</h1>
+
+    <form action="/tacos">
+        <p>
+         <label for="username">ユーザー名</label>
+         <input id="username" type="text" placeholder="ユーザー名" name="username">
+        </p>
+       <p>
+        <label for="password">パスワード</label>
+         <input id="password" type="password" placeholder="パスワード">
+       </p>
+       
+        <input type="color">
+
+        <button type="submit">送信</button>
+    </form>
+
+    <hr>
+
+    <form action="https://google.com/search">
+        <input type="text" name="q">
+        <button>google検索</button>
+    </form>
+
+    <h2>続・input!!!!</h2>
+    <p>
+        <form action="birds"><input type="checkbox" name="agree_tos" id="agree">
+        <label for="agree">利用規約に同意します。</label>
+        </form>
+    </p>
+
+    <p>
+        <label for="xs">XS</label>
+        <input type="radio" name="size" id="xs" value="xs">
+        <label for="s">S</label>
+        <input type="radio" name="size" id="s" value="s">
+        <label for="m">M</label>
+        <input type="radio" name="size" id="m" value="m">
+    </p>
+   <button>送信</button>
+
+   <h2>バリデーション 練習</h2>
+    <form action="demo">
+        <label for="first">名前：</label>
+        <input type="text" name="first" id="first" required>
+        <button>送信</button>
+         
+        
+    </form>
+
+
+</body>
+</html>
